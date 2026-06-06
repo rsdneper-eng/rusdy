@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-app: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-header: #FFFFFF;
+  --bg-surface: #F8FAFC;
+  --text-main: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #57657A;
+  --border-main: #CBD5E1;
+  --border-light: #E2E8F0;
+
+  /* Custom palette variables */
+  --emerald-50: #ECFDF5;
+  --emerald-100: #D1FAE5;
+  --emerald-700: #047857;
+  --emerald-800: #065F46;
+
+  --amber-50: #FFFBEB;
+  --amber-100: #FEF3C7;
+  --amber-200: #FDE68A;
+  --amber-700: #B55007;
+  --amber-800: #92400E;
+  --amber-900: #78350F;
+  --amber-950: #451A03;
+
+  --indigo-50: #EEF2FF;
+  --indigo-100: #E0E7FF;
+  --indigo-600: #4F46E5;
+  --indigo-700: #4338CA;
+  --indigo-800: #3730A3;
+  --indigo-900: #312E81;
+
+  --rose-50: #FFF1F2;
+  --rose-100: #FFE4E6;
+  --rose-700: #BE123C;
+  --rose-800: #9F1239;
+
+  --orange-50: #FFF7ED;
+  --orange-100: #FFEDD5;
+  --orange-700: #C2410C;
+
+  --sky-50: #F0F9FF;
+  --sky-100: #E0F2FE;
+  --sky-700: #0369A1;
+
+  --purple-50: #FAF5FF;
+  --purple-100: #F3E8FF;
+  --purple-700: #7E22CE;
+
+  --red-50: #FEF2F2;
+  --red-100: #FEE2E2;
+  --red-400: #F87171;
+  --red-600: #DC2626;
+  --red-650: rgba(239, 68, 68, 0.08);
+  --red-655: rgba(239, 68, 68, 0.15);
+}
+
+.dark {
+  --bg-app: #090D1A;
+  --bg-card: #111827;
+  --bg-header: #111827;
+  --bg-surface: #1E293B;
+  --text-main: #F9FAFB;
+  --text-secondary: #E5E7EB;
+  --text-muted: #9CA3AF;
+  --border-main: #374151;
+  --border-light: #1F2937;
+
+  /* Custom palette variables (specifically adjusted for dark mode glowing visibility) */
+  --emerald-50: rgba(16, 185, 129, 0.15);
+  --emerald-100: rgba(16, 185, 129, 0.25);
+  --emerald-700: #34D399;
+  --emerald-800: #6EE7B7;
+
+  --amber-50: rgba(245, 158, 11, 0.15);
+  --amber-100: rgba(245, 158, 11, 0.25);
+  --amber-200: rgba(245, 158, 11, 0.35);
+  --amber-700: #FBBF24;
+  --amber-800: #FCD34D;
+  --amber-900: #FDE047;
+  --amber-950: #FEF08A;
+
+  --indigo-50: rgba(99, 102, 241, 0.15);
+  --indigo-100: rgba(99, 102, 241, 0.25);
+  --indigo-600: #818CF8;
+  --indigo-700: #A5B4FC;
+  --indigo-800: #C7D2FE;
+  --indigo-900: #E0E7FF;
+
+  --rose-50: rgba(244, 63, 94, 0.14);
+  --rose-100: rgba(244, 63, 94, 0.24);
+  --rose-700: #FB7185;
+  --rose-800: #FDA4AF;
+
+  --orange-50: rgba(249, 115, 22, 0.15);
+  --orange-100: rgba(249, 115, 22, 0.25);
+  --orange-700: #FB923C;
+
+  --sky-50: rgba(56, 189, 248, 0.15);
+  --sky-100: rgba(56, 189, 248, 0.25);
+  --sky-700: #38BDF8;
+
+  --purple-50: rgba(168, 85, 247, 0.15);
+  --purple-100: rgba(168, 85, 247, 0.25);
+  --purple-700: #C084FC;
+
+  --red-50: rgba(239, 68, 68, 0.15);
+  --red-100: rgba(239, 68, 68, 0.25);
+  --red-400: #FCA5A5;
+  --red-600: #EF4444;
+  --red-650: rgba(239, 68, 68, 0.18);
+  --red-655: rgba(239, 68, 68, 0.25);
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Custom theme vars bound to CSS Variables */
+  --color-white: var(--bg-card);
+  --color-slate-50: var(--bg-surface);
+  --color-slate-100: var(--border-light);
+  --color-slate-200: var(--border-main);
+  --color-slate-800: var(--text-main);
+  --color-slate-900: var(--text-main);
+  --color-slate-700: var(--text-secondary);
+  --color-slate-650: var(--text-secondary);
+  --color-slate-600: var(--text-muted);
+  --color-slate-505: var(--text-muted);
+  --color-slate-500: var(--text-muted);
+  --color-slate-400: var(--text-muted);
+  
+  --color-gray-50: var(--bg-surface);
+  --color-gray-100: var(--border-light);
+  --color-gray-150: var(--border-main);
+  --color-gray-200: var(--border-main);
+  --color-gray-300: var(--border-main);
+  --color-gray-400: var(--text-muted);
+  --color-gray-500: var(--text-muted);
+  --color-gray-600: var(--text-secondary);
+  --color-gray-800: var(--text-main);
+  --color-gray-900: var(--text-main);
+
+  /* Mapping safety alerts / states / metrics dynamically */
+  --color-emerald-50: var(--emerald-50);
+  --color-emerald-100: var(--emerald-100);
+  --color-emerald-700: var(--emerald-700);
+  --color-emerald-800: var(--emerald-800);
+
+  --color-amber-50: var(--amber-50);
+  --color-amber-100: var(--amber-100);
+  --color-amber-200: var(--amber-200);
+  --color-amber-700: var(--amber-700);
+  --color-amber-800: var(--amber-800);
+  --color-amber-900: var(--amber-900);
+  --color-amber-950: var(--amber-950);
+
+  --color-indigo-50: var(--indigo-50);
+  --color-indigo-100: var(--indigo-100);
+  --color-indigo-600: var(--indigo-600);
+  --color-indigo-700: var(--indigo-700);
+  --color-indigo-800: var(--indigo-800);
+  --color-indigo-900: var(--indigo-900);
+
+  --color-rose-50: var(--rose-50);
+  --color-rose-100: var(--rose-100);
+  --color-rose-700: var(--rose-700);
+  --color-rose-800: var(--rose-800);
+
+  --color-orange-50: var(--orange-50);
+  --color-orange-100: var(--orange-100);
+  --color-orange-700: var(--orange-700);
+
+  --color-sky-50: var(--sky-50);
+  --color-sky-100: var(--sky-100);
+  --color-sky-700: var(--sky-700);
+
+  --color-purple-50: var(--purple-50);
+  --color-purple-100: var(--purple-100);
+  --color-purple-700: var(--purple-700);
+
+  --color-red-50: var(--red-50);
+  --color-red-100: var(--red-100);
+  --color-red-400: var(--red-400);
+  --color-red-600: var(--red-600);
+  --color-red-650: var(--red-650);
+  --color-red-655: var(--red-655);
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+}
+
+/* Butter smooth transition for theme switches */
+div, aside, main, header, footer, p, h1, h2, h3, h4, h5, h6, span, button, table, th, td, input, select, textarea {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Custom scrollbar matching professional layout */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print optimizations */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  .print\:hidden {
+    display: none !important;
+  }
+  #printable-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .page-break {
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+}

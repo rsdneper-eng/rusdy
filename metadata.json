@@ -1,0 +1,6 @@
+{
+  "name": "Si-BETA",
+  "description": "Sistem Analisis Beban Trafo - Pendataan aset, pengukuran siang/malam, analisa kondisi pembebanan, rekapitulasi, dan pembuatan laporan teknis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
